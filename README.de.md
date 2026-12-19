@@ -211,7 +211,7 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
    "properties": {
     "title": "Madrid · Spanien",
     "description": "Mein Zuhause heute: Hier entwickle ich Software bei EMPA.",
-    "marker-color": "#1593A8",
+    "marker-color": "#D2502E",
     "marker-size": "medium"
    },
    "geometry": {

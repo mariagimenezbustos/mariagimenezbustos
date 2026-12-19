@@ -211,7 +211,7 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
    "properties": {
     "title": "Madrid · España",
     "description": "Mi casa hoy, donde desarrollo software en EMPA.",
-    "marker-color": "#1593A8",
+    "marker-color": "#D2502E",
     "marker-size": "medium"
    },
    "geometry": {

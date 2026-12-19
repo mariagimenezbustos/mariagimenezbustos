@@ -211,7 +211,7 @@ Tap a tile to open the project. Client names are kept private.
    "properties": {
     "title": "Madrid · Spain",
     "description": "Home today, building software at EMPA.",
-    "marker-color": "#1593A8",
+    "marker-color": "#D2502E",
     "marker-size": "medium"
    },
    "geometry": {

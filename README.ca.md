@@ -211,7 +211,7 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
    "properties": {
     "title": "Madrid · Espanya",
     "description": "Casa meva avui, on desenvolupo programari a EMPA.",
-    "marker-color": "#1593A8",
+    "marker-color": "#D2502E",
     "marker-size": "medium"
    },
    "geometry": {

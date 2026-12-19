@@ -211,7 +211,7 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
    "properties": {
     "title": "Madrid · Spagna",
     "description": "Casa mia oggi, dove sviluppo software in EMPA.",
-    "marker-color": "#1593A8",
+    "marker-color": "#D2502E",
     "marker-size": "medium"
    },
    "geometry": {

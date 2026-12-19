@@ -149,7 +149,7 @@ export const places: Place[] = [
     country: SPAIN,
     lat: 40.4168,
     lng: -3.7038,
-    color: 'turquoise',
+    color: 'terracotta',
     note: {
       en: 'Home today, building software at EMPA.',
       es: 'Mi casa hoy, donde desarrollo software en EMPA.',
