@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="470" viewBox="0 0 440 470" role="img" aria-labelledby="t d">
+<title id="t">Robot training data integration · Robotics company</title><desc id="d">API developer</desc>
+<style>.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+.m-arm{animation:arm 8s ease-in-out infinite}@keyframes arm{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+.m-fore{animation:fore 4s ease-in-out infinite}@keyframes fore{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+.m-pa{animation:pa 8s infinite}@keyframes pa{0%,4%{opacity:0;transform:none}5%{opacity:1}20%{opacity:1;transform:translateX(150px)}22%,100%{opacity:0;transform:translateX(150px)}}
+.m-n0{animation:n0 8s infinite}@keyframes n0{0%,20%{opacity:1}21%,99%{opacity:0}100%{opacity:1}}
+.m-n1{animation:n1 8s infinite}@keyframes n1{0%,20%{opacity:0}21%,62%{opacity:1}63%,100%{opacity:0}}
+.m-n2{animation:n2 8s infinite}@keyframes n2{0%,62%{opacity:0}63%,97%{opacity:1}99%,100%{opacity:0}}
+.m-pb{animation:pb 8s infinite}@keyframes pb{0%,26%{opacity:0;transform:none}27%{opacity:1}36%{opacity:1;transform:translateX(70px)}42%,100%{opacity:0;transform:translateX(70px) translateY(14px)}}
+.m-pbred{animation:pbred 8s infinite}@keyframes pbred{0%,35%{opacity:0}36%,100%{opacity:1}}
+.m-retry{animation:retry 8s infinite}@keyframes retry{0%,40%{opacity:0}43%,52%{opacity:1}56%,100%{opacity:0}}
+.m-pc{animation:pc 8s infinite}@keyframes pc{0%,48%{opacity:0;transform:none}49%{opacity:1}62%{opacity:1;transform:translateX(150px)}64%,100%{opacity:0;transform:translateX(150px)}}
+.m-pd{animation:pd 8s infinite}@keyframes pd{0%,68%{opacity:0;transform:none}69%{opacity:1}80%{opacity:1;transform:translateX(150px)}82%,100%{opacity:0;transform:translateX(150px)}}
+.m-dup{transform-box:fill-box;transform-origin:center;animation:dup 8s infinite}@keyframes dup{0%,80%{opacity:0;transform:scale(.4)}83%{opacity:1;transform:scale(1.12)}85%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}
+.go{animation:go 2.6s ease-in-out infinite;animation-delay:0.6s}
+@keyframes go{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(5px)}}
+.enter{animation:enter .7s cubic-bezier(.2,.9,.3,1.1) both;animation-delay:0.24s}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<defs><clipPath id="tile"><rect width="440" height="470" rx="26"/></clipPath><clipPath id="stage"><rect width="384" height="230" rx="14"/></clipPath></defs>
+<g class="enter">
+<g clip-path="url(#tile)"><rect width="440" height="470" fill="#1593A8"/><circle cx="0" cy="0" r="46" fill="#73BECB"/><circle cx="0" cy="0" r="30" fill="#1593A8"/><circle cx="440" cy="0" r="46" fill="#73BECB"/><circle cx="440" cy="0" r="30" fill="#1593A8"/><circle cx="0" cy="470" r="46" fill="#73BECB"/><circle cx="0" cy="470" r="30" fill="#1593A8"/><circle cx="440" cy="470" r="46" fill="#73BECB"/><circle cx="440" cy="470" r="30" fill="#1593A8"/></g>
+<rect x="18" y="18" width="404" height="434" rx="18" fill="#FBF7EE"/>
+<g transform="translate(28 28)"><g clip-path="url(#stage)"><rect width="384" height="230" fill="#E8F4F6"/>
+<rect x="10" y="52" width="104" height="124" rx="14" fill="#FFFFFF" stroke="#96CED8"/>
+<rect x="40" y="148" width="44" height="12" rx="3" fill="#1D2433"/>
+<g class="m-arm" style="transform-origin:62px 146px"><rect x="57" y="96" width="10" height="52" rx="5" fill="#1593A8"/>
+<g class="m-fore" style="transform-origin:62px 100px"><rect x="58" y="96" width="44" height="9" rx="4.5" fill="#117686"/><path d="M100 92v6M100 104v6" stroke="#1D2433" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="62" cy="100" r="6" fill="#1D2433"/></g>
+<circle cx="62" cy="146" r="7" fill="#1D2433"/>
+<path d="M118 112H266" stroke="#C7C8CC" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="270" y="40" width="104" height="150" rx="14" fill="#FFFFFF" stroke="#96CED8"/>
+<rect x="282" y="52" width="50" height="7" rx="3.5" fill="#C7C8CC"/>
+<text class="mono" x="282" y="80" font-size="9" font-weight="700" fill="#5B6274">SESSIONS</text>
+<text class="sans m-n0" x="282" y="112" font-size="28" font-weight="800" fill="#1D2433">12</text><text class="sans m-n1" x="282" y="112" font-size="28" font-weight="800" fill="#1D2433">13</text><text class="sans m-n2" x="282" y="112" font-size="28" font-weight="800" fill="#1D2433">14</text>
+<rect x="284" y="150" width="11" height="26" rx="3" fill="#96CED8"/><rect x="300" y="136" width="11" height="40" rx="3" fill="#96CED8"/><rect x="316" y="144" width="11" height="32" rx="3" fill="#96CED8"/><rect x="332" y="126" width="11" height="50" rx="3" fill="#96CED8"/><rect x="348" y="132" width="11" height="44" rx="3" fill="#1593A8"/>
+<rect class="m-pa" x="112" y="105" width="14" height="14" rx="3" fill="#1593A8"/>
+<g class="m-pb"><rect x="112" y="105" width="14" height="14" rx="3" fill="#1593A8"/><rect class="m-pbred" x="112" y="105" width="14" height="14" rx="3" fill="#D93B30"/></g>
+<g class="m-retry"><path d="M156 84a11 11 0 1 1-3.2-7.8" fill="none" stroke="#138497" stroke-width="2.6" stroke-linecap="round"/><path d="M147.5 74.5l6 1.8-1.4 6" fill="none" stroke="#138497" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="mono" x="162" y="88" font-size="10" font-weight="700" fill="#117686">retry</text></g>
+<rect class="m-pc" x="112" y="105" width="14" height="14" rx="3" fill="#1593A8"/>
+<rect class="m-pd" x="112" y="105" width="14" height="14" rx="3" fill="none" stroke="#1593A8" stroke-width="2" stroke-dasharray="3 2"/>
+<g class="m-dup"><rect x="168" y="128" width="96" height="22" rx="11" fill="#D0E9EE"/><text class="mono" x="216" y="143" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0D5865">counted once ✓</text></g></g></g>
+<text class="mono" x="38" y="290" font-size="12" font-weight="700" letter-spacing="1.8" fill="#1593A8">ROBOTICS COMPANY</text>
+<text class="sans" x="38" y="316" font-size="25" font-weight="800" letter-spacing="-.3" fill="#1D2433">Robot training data</text><text class="sans" x="38" y="346" font-size="25" font-weight="800" letter-spacing="-.3" fill="#1D2433">integration</text>
+<text class="sans" x="38" y="378" font-size="15" fill="#5B6274">API developer</text>
+<rect x="38" y="410" width="90" height="24" rx="7" fill="#DCEFF2"/><text class="mono" x="83" y="426" font-size="12" text-anchor="middle" fill="#0E606D">TypeScript</text><rect x="134" y="410" width="75.6" height="24" rx="7" fill="#DCEFF2"/><text class="mono" x="171.8" y="426" font-size="12" text-anchor="middle" fill="#0E606D">REST API</text><rect x="215.6" y="410" width="68.4" height="24" rx="7" fill="#DCEFF2"/><text class="mono" x="249.8" y="426" font-size="12" text-anchor="middle" fill="#0E606D">OpenAPI</text>
+<g class="go"><circle cx="392" cy="422" r="20" fill="#1593A8"/><path d="M383 422h17m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

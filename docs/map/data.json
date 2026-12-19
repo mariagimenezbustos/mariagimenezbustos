@@ -1,0 +1,388 @@
+{
+  "profileUrl": "https://github.com/mariagimenezbustos",
+  "name": "Maria Gimenez Bustos",
+  "map": {
+    "provider": "maplibre",
+    "maplibreStyle": "https://tiles.openfreemap.org/styles/positron",
+    "mapboxStyle": "mapbox://styles/mapbox/light-v11",
+    "mapboxToken": ""
+  },
+  "palette": {
+    "cobalt": "#1E4FA3",
+    "turquoise": "#1593A8",
+    "saffron": "#E9A82A",
+    "terracotta": "#D2502E",
+    "olive": "#4F8F45",
+    "sky": "#5FB2E0",
+    "orange": "#EE7F2D",
+    "plum": "#8A3E7D"
+  },
+  "countries": 7,
+  "places": [
+    {
+      "id": "barcelona",
+      "lat": 41.3874,
+      "lng": 2.1686,
+      "color": "#D2502E",
+      "badge": "born",
+      "city": {
+        "en": "Barcelona",
+        "es": "Barcelona",
+        "ca": "Barcelona",
+        "de": "Barcelona",
+        "it": "Barcelona"
+      },
+      "country": {
+        "en": "Spain",
+        "es": "España",
+        "ca": "Espanya",
+        "de": "Spanien",
+        "it": "Spagna"
+      },
+      "note": {
+        "en": "Born and raised. Studied applied languages at Universitat Pompeu Fabra.",
+        "es": "Aquí nací y crecí. Estudié Lenguas Aplicadas en la Universitat Pompeu Fabra.",
+        "ca": "Hi vaig néixer i créixer. Vaig estudiar Llengües Aplicades a la Universitat Pompeu Fabra.",
+        "de": "Hier geboren und aufgewachsen. Studium der Angewandten Sprachen an der Universitat Pompeu Fabra.",
+        "it": "Nata e cresciuta qui. Ho studiato Lingue Applicate all'Universitat Pompeu Fabra."
+      }
+    },
+    {
+      "id": "exeter",
+      "lat": 50.7184,
+      "lng": -3.5339,
+      "color": "#1E4FA3",
+      "badge": null,
+      "city": {
+        "en": "Exeter",
+        "es": "Exeter",
+        "ca": "Exeter",
+        "de": "Exeter",
+        "it": "Exeter"
+      },
+      "country": {
+        "en": "England",
+        "es": "Inglaterra",
+        "ca": "Anglaterra",
+        "de": "England",
+        "it": "Inghilterra"
+      },
+      "note": {
+        "en": "A couple of summers in England.",
+        "es": "Un par de veranos en Inglaterra.",
+        "ca": "Un parell d'estius a Anglaterra.",
+        "de": "Ein paar Sommer in England.",
+        "it": "Un paio d'estati in Inghilterra."
+      }
+    },
+    {
+      "id": "scarborough",
+      "lat": 54.2831,
+      "lng": -0.3998,
+      "color": "#1E4FA3",
+      "badge": null,
+      "city": {
+        "en": "Scarborough",
+        "es": "Scarborough",
+        "ca": "Scarborough",
+        "de": "Scarborough",
+        "it": "Scarborough"
+      },
+      "country": {
+        "en": "England",
+        "es": "Inglaterra",
+        "ca": "Anglaterra",
+        "de": "England",
+        "it": "Inghilterra"
+      },
+      "note": {
+        "en": "A couple of summers in England.",
+        "es": "Un par de veranos en Inglaterra.",
+        "ca": "Un parell d'estius a Anglaterra.",
+        "de": "Ein paar Sommer in England.",
+        "it": "Un paio d'estati in Inghilterra."
+      }
+    },
+    {
+      "id": "southaven",
+      "lat": 34.9889,
+      "lng": -90.0126,
+      "color": "#8A3E7D",
+      "badge": null,
+      "city": {
+        "en": "Southaven, Mississippi",
+        "es": "Southaven, Mississippi",
+        "ca": "Southaven, Mississippi",
+        "de": "Southaven, Mississippi",
+        "it": "Southaven, Mississippi"
+      },
+      "country": {
+        "en": "United States",
+        "es": "Estados Unidos",
+        "ca": "Estats Units",
+        "de": "USA",
+        "it": "Stati Uniti"
+      },
+      "note": {
+        "en": "Junior year of high school.",
+        "es": "Un curso de instituto (junior year).",
+        "ca": "Un curs d'institut (junior year).",
+        "de": "Junior Year an der High School.",
+        "it": "Un anno di liceo (junior year)."
+      }
+    },
+    {
+      "id": "milan",
+      "lat": 45.4642,
+      "lng": 9.19,
+      "color": "#4F8F45",
+      "badge": null,
+      "city": {
+        "en": "Milan",
+        "es": "Milán",
+        "ca": "Milà",
+        "de": "Mailand",
+        "it": "Milano"
+      },
+      "country": {
+        "en": "Italy",
+        "es": "Italia",
+        "ca": "Itàlia",
+        "de": "Italien",
+        "it": "Italia"
+      },
+      "note": {
+        "en": "A summer as an au pair, between Milan and the Costa Smeralda.",
+        "es": "Un verano como au pair, entre Milán y la Costa Smeralda.",
+        "ca": "Un estiu com a au pair, entre Milà i la Costa Smeralda.",
+        "de": "Ein Sommer als Au-pair zwischen Mailand und der Costa Smeralda.",
+        "it": "Un'estate come au pair, tra Milano e la Costa Smeralda."
+      }
+    },
+    {
+      "id": "costa-smeralda",
+      "lat": 41.1367,
+      "lng": 9.5341,
+      "color": "#4F8F45",
+      "badge": null,
+      "city": {
+        "en": "Costa Smeralda",
+        "es": "Costa Smeralda",
+        "ca": "Costa Smeralda",
+        "de": "Costa Smeralda",
+        "it": "Costa Smeralda"
+      },
+      "country": {
+        "en": "Italy",
+        "es": "Italia",
+        "ca": "Itàlia",
+        "de": "Italien",
+        "it": "Italia"
+      },
+      "note": {
+        "en": "A summer as an au pair, between Milan and the Costa Smeralda.",
+        "es": "Un verano como au pair, entre Milán y la Costa Smeralda.",
+        "ca": "Un estiu com a au pair, entre Milà i la Costa Smeralda.",
+        "de": "Ein Sommer als Au-pair zwischen Mailand und der Costa Smeralda.",
+        "it": "Un'estate come au pair, tra Milano e la Costa Smeralda."
+      }
+    },
+    {
+      "id": "siegen",
+      "lat": 50.8749,
+      "lng": 8.0243,
+      "color": "#E9A82A",
+      "badge": null,
+      "city": {
+        "en": "Siegen",
+        "es": "Siegen",
+        "ca": "Siegen",
+        "de": "Siegen",
+        "it": "Siegen"
+      },
+      "country": {
+        "en": "Germany",
+        "es": "Alemania",
+        "ca": "Alemanya",
+        "de": "Deutschland",
+        "it": "Germania"
+      },
+      "note": {
+        "en": "An Erasmus semester.",
+        "es": "Un semestre de Erasmus.",
+        "ca": "Un semestre d'Erasmus.",
+        "de": "Ein Erasmus-Semester.",
+        "it": "Un semestre in Erasmus."
+      }
+    },
+    {
+      "id": "antwerp",
+      "lat": 51.2194,
+      "lng": 4.4025,
+      "color": "#EE7F2D",
+      "badge": null,
+      "city": {
+        "en": "Antwerp",
+        "es": "Amberes",
+        "ca": "Anvers",
+        "de": "Antwerpen",
+        "it": "Anversa"
+      },
+      "country": {
+        "en": "Belgium",
+        "es": "Bélgica",
+        "ca": "Bèlgica",
+        "de": "Belgien",
+        "it": "Belgio"
+      },
+      "note": {
+        "en": "An Erasmus semester.",
+        "es": "Un semestre de Erasmus.",
+        "ca": "Un semestre d'Erasmus.",
+        "de": "Ein Erasmus-Semester.",
+        "it": "Un semestre in Erasmus."
+      }
+    },
+    {
+      "id": "vienna",
+      "lat": 48.2082,
+      "lng": 16.3738,
+      "color": "#5FB2E0",
+      "badge": null,
+      "city": {
+        "en": "Vienna",
+        "es": "Viena",
+        "ca": "Viena",
+        "de": "Wien",
+        "it": "Vienna"
+      },
+      "country": {
+        "en": "Austria",
+        "es": "Austria",
+        "ca": "Àustria",
+        "de": "Österreich",
+        "it": "Austria"
+      },
+      "note": {
+        "en": "A year as a Spanish language assistant in two high schools.",
+        "es": "Un año como auxiliar de conversación de español en dos institutos.",
+        "ca": "Un any com a auxiliar de conversa d'espanyol a dos instituts.",
+        "de": "Ein Jahr als Fremdsprachenassistentin für Spanisch an zwei Schulen.",
+        "it": "Un anno come assistente di lingua spagnola in due scuole superiori."
+      }
+    },
+    {
+      "id": "munich",
+      "lat": 48.1351,
+      "lng": 11.582,
+      "color": "#E9A82A",
+      "badge": null,
+      "city": {
+        "en": "Munich",
+        "es": "Múnich",
+        "ca": "Munic",
+        "de": "München",
+        "it": "Monaco di Baviera"
+      },
+      "country": {
+        "en": "Germany",
+        "es": "Alemania",
+        "ca": "Alemanya",
+        "de": "Deutschland",
+        "it": "Germania"
+      },
+      "note": {
+        "en": "A year working in marketing.",
+        "es": "Un año trabajando en marketing.",
+        "ca": "Un any treballant en màrqueting.",
+        "de": "Ein Jahr im Marketing.",
+        "it": "Un anno nel marketing."
+      }
+    },
+    {
+      "id": "madrid",
+      "lat": 40.4168,
+      "lng": -3.7038,
+      "color": "#1593A8",
+      "badge": "now",
+      "city": {
+        "en": "Madrid",
+        "es": "Madrid",
+        "ca": "Madrid",
+        "de": "Madrid",
+        "it": "Madrid"
+      },
+      "country": {
+        "en": "Spain",
+        "es": "España",
+        "ca": "Espanya",
+        "de": "Spanien",
+        "it": "Spagna"
+      },
+      "note": {
+        "en": "Home today, building software at EMPA.",
+        "es": "Mi casa hoy, donde desarrollo software en EMPA.",
+        "ca": "Casa meva avui, on desenvolupo programari a EMPA.",
+        "de": "Mein Zuhause heute: Hier entwickle ich Software bei EMPA.",
+        "it": "Casa mia oggi, dove sviluppo software in EMPA."
+      }
+    }
+  ],
+  "i18n": {
+    "en": {
+      "title": "Places I've called home",
+      "subtitle": "{countries} countries · {places} places",
+      "tour": "Take the tour",
+      "stop": "Stop",
+      "showAll": "Show all",
+      "born": "Born here",
+      "now": "Home now",
+      "back": "Back to GitHub",
+      "langName": "English"
+    },
+    "es": {
+      "title": "Los lugares donde he vivido",
+      "subtitle": "{countries} países · {places} lugares",
+      "tour": "Hacer el recorrido",
+      "stop": "Parar",
+      "showAll": "Ver todo",
+      "born": "Aquí nací",
+      "now": "Mi casa hoy",
+      "back": "Volver a GitHub",
+      "langName": "Español"
+    },
+    "ca": {
+      "title": "Els llocs on he viscut",
+      "subtitle": "{countries} països · {places} llocs",
+      "tour": "Fes el recorregut",
+      "stop": "Atura",
+      "showAll": "Mostra-ho tot",
+      "born": "Aquí vaig néixer",
+      "now": "Casa meva avui",
+      "back": "Torna a GitHub",
+      "langName": "Català"
+    },
+    "de": {
+      "title": "Orte, an denen ich gelebt habe",
+      "subtitle": "{countries} Länder · {places} Orte",
+      "tour": "Rundflug starten",
+      "stop": "Stopp",
+      "showAll": "Alle zeigen",
+      "born": "Hier geboren",
+      "now": "Heute zu Hause",
+      "back": "Zurück zu GitHub",
+      "langName": "Deutsch"
+    },
+    "it": {
+      "title": "I luoghi in cui ho vissuto",
+      "subtitle": "{countries} paesi · {places} luoghi",
+      "tour": "Fai il tour",
+      "stop": "Ferma",
+      "showAll": "Mostra tutto",
+      "born": "Qui sono nata",
+      "now": "Casa mia oggi",
+      "back": "Torna a GitHub",
+      "langName": "Italiano"
+    }
+  }
+}

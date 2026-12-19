@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="470" viewBox="0 0 440 470" role="img" aria-labelledby="t d">
+<title id="t">Timesheet processing &amp; invoicing · ERP software</title><desc id="d">Solution architect &amp; AI engineer</desc>
+<style>.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+.m-beam,.m-beamline{animation:beam 7s infinite}
+@keyframes beam{0%,4%{opacity:0;transform:translateY(0)}6%{opacity:1}44%{opacity:1;transform:translateY(124px)}48%,100%{opacity:0;transform:translateY(124px)}}
+.m-h0{animation:h0 7s infinite}@keyframes h0{0%,8%{opacity:0;transform:translateX(-180px)}14%,92%{opacity:1;transform:none}96%,100%{opacity:0}}.m-h1{animation:h1 7s infinite}@keyframes h1{0%,16%{opacity:0;transform:translateX(-180px)}22%,92%{opacity:1;transform:none}96%,100%{opacity:0}}.m-h2{animation:h2 7s infinite}@keyframes h2{0%,24%{opacity:0;transform:translateX(-180px)}30%,92%{opacity:1;transform:none}96%,100%{opacity:0}}.m-h3{animation:h3 7s infinite}@keyframes h3{0%,32%{opacity:0;transform:translateX(-180px)}38%,92%{opacity:1;transform:none}96%,100%{opacity:0}}.m-h4{animation:h4 7s infinite}@keyframes h4{0%,40%{opacity:0;transform:translateX(-180px)}46%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.m-total{animation:tot 7s infinite}@keyframes tot{0%,52%{opacity:0}55%,92%{opacity:1}96%,100%{opacity:0}}
+.m-v2{animation:v2 7s infinite}
+@keyframes v2{0%,60%{opacity:0;transform:translate(30px,-20px)}66%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.m-fix{transform-box:fill-box;transform-origin:center;animation:fix 7s infinite}@keyframes fix{0%,70%{opacity:0;transform:scale(.4)}73%{opacity:1;transform:scale(1.12)}75%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}
+.m-total2{animation:tot2 7s infinite}@keyframes tot2{0%,76%{opacity:0}79%,92%{opacity:1}96%,100%{opacity:0}}
+.go{animation:go 2.6s ease-in-out infinite;animation-delay:0.3s}
+@keyframes go{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(5px)}}
+.enter{animation:enter .7s cubic-bezier(.2,.9,.3,1.1) both;animation-delay:0.12s}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<defs><clipPath id="tile"><rect width="440" height="470" rx="26"/></clipPath><clipPath id="stage"><rect width="384" height="230" rx="14"/></clipPath></defs>
+<g class="enter">
+<g clip-path="url(#tile)"><rect width="440" height="470" fill="#E9A82A"/><circle cx="0" cy="0" r="46" fill="#F2CB7F"/><circle cx="0" cy="0" r="30" fill="#E9A82A"/><circle cx="440" cy="0" r="46" fill="#F2CB7F"/><circle cx="440" cy="0" r="30" fill="#E9A82A"/><circle cx="0" cy="470" r="46" fill="#F2CB7F"/><circle cx="0" cy="470" r="30" fill="#E9A82A"/><circle cx="440" cy="470" r="46" fill="#F2CB7F"/><circle cx="440" cy="470" r="30" fill="#E9A82A"/></g>
+<rect x="18" y="18" width="404" height="434" rx="18" fill="#FBF7EE"/>
+<g transform="translate(28 28)"><g clip-path="url(#stage)"><rect width="384" height="230" fill="#FDF6EA"/>
+
+<path d="M22 14h104l22 22v164h-126z" fill="#FFFFFF" stroke="#D2D3D6"/>
+<path d="M126 14v22h22" fill="#E8E9EB" stroke="#D2D3D6"/>
+<rect x="32" y="24" width="30" height="14" rx="3" fill="#D93B30"/><text class="mono" x="47" y="35" font-size="9" font-weight="800" text-anchor="middle" fill="#fff">PDF</text>
+<rect x="34" y="52" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="136" y="59" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text><rect x="34" y="80" width="40" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="136" y="87" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">7.5h</text><rect x="34" y="108" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="136" y="115" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text><rect x="34" y="136" width="40" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="136" y="143" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">6h</text><rect x="34" y="164" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="136" y="171" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text>
+<rect class="m-beam" x="26" y="44" width="122" height="20" rx="4" fill="#E9A82A" opacity=".28"/>
+<rect class="m-beamline" x="26" y="53" width="122" height="2.5" fill="#E9A82A"/>
+<g class="m-v2">
+<path d="M34 26h104l22 22v164h-126z" fill="#FFFFFF" stroke="#D2D3D6"/>
+<path d="M138 26v22h22" fill="#E8E9EB" stroke="#D2D3D6"/>
+<rect x="44" y="36" width="24" height="14" rx="3" fill="#E9A82A"/><text class="mono" x="56" y="47" font-size="9" font-weight="800" text-anchor="middle" fill="#fff">v2</text>
+<rect x="46" y="64" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="148" y="71" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text><rect x="46" y="92" width="40" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="148" y="99" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">7.5h</text><rect x="46" y="120" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="148" y="127" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text><rect x="46" y="148" width="40" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="148" y="155" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">7h</text><rect x="46" y="176" width="54" height="7" rx="3.5" fill="#CDCFD2"/><text class="mono" x="148" y="183" font-size="11" font-weight="700" text-anchor="end" fill="#5B6274">8h</text>
+</g>
+<rect x="212" y="14" width="158" height="202" rx="10" fill="#FFFFFF" stroke="#F4D495"/>
+<rect x="212" y="14" width="158" height="30" rx="10" fill="#E9A82A"/><rect x="212" y="34" width="158" height="10" fill="#E9A82A"/>
+<text class="sans" x="226" y="34" font-size="13" font-weight="800" fill="#fff">INVOICE</text>
+<rect x="226" y="56" width="62" height="7" rx="3.5" fill="#DDDEE0"/><g class="m-h0"><rect x="306" y="49" width="50" height="20" rx="6" fill="#FAE9CA"/><text class="mono" x="331" y="63" font-size="11" font-weight="800" text-anchor="middle" fill="#805C17">8h</text></g><rect x="226" y="84" width="62" height="7" rx="3.5" fill="#DDDEE0"/><g class="m-h1"><rect x="306" y="77" width="50" height="20" rx="6" fill="#FAE9CA"/><text class="mono" x="331" y="91" font-size="11" font-weight="800" text-anchor="middle" fill="#805C17">7.5h</text></g><rect x="226" y="112" width="62" height="7" rx="3.5" fill="#DDDEE0"/><g class="m-h2"><rect x="306" y="105" width="50" height="20" rx="6" fill="#FAE9CA"/><text class="mono" x="331" y="119" font-size="11" font-weight="800" text-anchor="middle" fill="#805C17">8h</text></g><rect x="226" y="140" width="62" height="7" rx="3.5" fill="#DDDEE0"/><g class="m-h3"><rect x="306" y="133" width="50" height="20" rx="6" fill="#FAE9CA"/><text class="mono" x="331" y="147" font-size="11" font-weight="800" text-anchor="middle" fill="#805C17">6h</text></g><rect x="226" y="168" width="62" height="7" rx="3.5" fill="#DDDEE0"/><g class="m-h4"><rect x="306" y="161" width="50" height="20" rx="6" fill="#FAE9CA"/><text class="mono" x="331" y="175" font-size="11" font-weight="800" text-anchor="middle" fill="#805C17">8h</text></g>
+<g class="m-fix"><rect x="306" y="133" width="50" height="20" rx="6" fill="#E9A82A"/><text class="mono" x="331" y="147" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">7h</text></g>
+<line x1="226" y1="186" x2="356" y2="186" stroke="#D2D3D6"/>
+<g class="m-total"><text class="sans" x="226" y="205" font-size="12" font-weight="800" fill="#1D2433">Σ</text><text class="mono" x="356" y="205" font-size="12" font-weight="800" text-anchor="end" fill="#1D2433">37.5h</text></g>
+<g class="m-total2"><rect x="292" y="192" width="66" height="18" fill="#FFFFFF"/><text class="mono" x="356" y="205" font-size="12" font-weight="800" text-anchor="end" fill="#E9A82A">36.5h</text></g></g></g>
+<text class="mono" x="38" y="290" font-size="12" font-weight="700" letter-spacing="1.8" fill="#E9A82A">ERP SOFTWARE</text>
+<text class="sans" x="38" y="316" font-size="25" font-weight="800" letter-spacing="-.3" fill="#1D2433">Timesheet processing &amp;</text><text class="sans" x="38" y="346" font-size="25" font-weight="800" letter-spacing="-.3" fill="#1D2433">invoicing</text>
+<text class="sans" x="38" y="378" font-size="15" fill="#5B6274">Solution architect &amp; AI engineer</text>
+<rect x="38" y="410" width="90" height="24" rx="7" fill="#FCF2DF"/><text class="mono" x="83" y="426" font-size="12" text-anchor="middle" fill="#976D1B">TypeScript</text><rect x="134" y="410" width="212.4" height="24" rx="7" fill="#FCF2DF"/><text class="mono" x="240.2" y="426" font-size="12" text-anchor="middle" fill="#976D1B">Azure Document Intelligence</text>
+<g class="go"><circle cx="392" cy="422" r="20" fill="#E9A82A"/><path d="M383 422h17m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="470" viewBox="0 0 440 470" role="img" aria-labelledby="t d">
+<title id="t">Agentic AI for sales billing · Corporación farmacéutica</title><desc id="d">Technical consultant &amp; developer</desc>
+<style>.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+.m-c1{transform-box:fill-box;transform-origin:center;animation:c1 7s infinite}.m-c2{transform-box:fill-box;transform-origin:center;animation:c2 7s infinite}
+@keyframes c1{0%,12%{opacity:0;transform:scale(.4)}15%{opacity:1;transform:scale(1.12)}17%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}@keyframes c2{0%,24%{opacity:0;transform:scale(.4)}27%{opacity:1;transform:scale(1.12)}29%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(1)}}
+.m-btn{animation:btn 7s infinite}@keyframes btn{0%,30%{opacity:0}33%,92%{opacity:1}96%,100%{opacity:0}}
+.m-file{animation:file 7s infinite}
+@keyframes file{0%,36%{opacity:0;transform:translateX(-70px)}44%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.m-lock{animation:lock 7s infinite}
+@keyframes lock{0%,46%{opacity:0;transform:translateY(-34px)}52%{opacity:1;transform:translateY(3px)}55%,92%{opacity:1;transform:none}96%,100%{opacity:0}}
+.m-p0{animation:p0 7s infinite}@keyframes p0{0%,58%{opacity:0;transform:none}60%{opacity:1}70%{opacity:1;transform:translate(62px,-71px)}72%,100%{opacity:0;transform:translate(62px,-71px)}}
+.m-hit0{animation:h0 7s infinite}@keyframes h0{0%,70%{opacity:0}73%,92%{opacity:1}96%,100%{opacity:0}}.m-p1{animation:p1 7s infinite}@keyframes p1{0%,61%{opacity:0;transform:none}63%{opacity:1}73%{opacity:1;transform:translate(62px,0px)}75%,100%{opacity:0;transform:translate(62px,0px)}}
+.m-hit1{animation:h1 7s infinite}@keyframes h1{0%,73%{opacity:0}76%,92%{opacity:1}96%,100%{opacity:0}}.m-p2{animation:p2 7s infinite}@keyframes p2{0%,64%{opacity:0;transform:none}66%{opacity:1}76%{opacity:1;transform:translate(62px,71px)}78%,100%{opacity:0;transform:translate(62px,71px)}}
+.m-hit2{animation:h2 7s infinite}@keyframes h2{0%,76%{opacity:0}79%,92%{opacity:1}96%,100%{opacity:0}}
+.go{animation:go 2.6s ease-in-out infinite;animation-delay:0.0s}
+@keyframes go{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(5px)}}
+.enter{animation:enter .7s cubic-bezier(.2,.9,.3,1.1) both;animation-delay:0.00s}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<defs><clipPath id="tile"><rect width="440" height="470" rx="26"/></clipPath><clipPath id="stage"><rect width="384" height="230" rx="14"/></clipPath></defs>
+<g class="enter">
+<g clip-path="url(#tile)"><rect width="440" height="470" fill="#1E4FA3"/><circle cx="0" cy="0" r="46" fill="#7895C8"/><circle cx="0" cy="0" r="30" fill="#1E4FA3"/><circle cx="440" cy="0" r="46" fill="#7895C8"/><circle cx="440" cy="0" r="30" fill="#1E4FA3"/><circle cx="0" cy="470" r="46" fill="#7895C8"/><circle cx="0" cy="470" r="30" fill="#1E4FA3"/><circle cx="440" cy="470" r="46" fill="#7895C8"/><circle cx="440" cy="470" r="30" fill="#1E4FA3"/></g>
+<rect x="18" y="18" width="404" height="434" rx="18" fill="#FBF7EE"/>
+<g transform="translate(28 28)"><g clip-path="url(#stage)"><rect width="384" height="230" fill="#E9EDF6"/>
+<rect x="14" y="16" width="206" height="198" rx="12" fill="#FFFFFF" stroke="#BCCAE3"/>
+<rect x="14" y="16" width="206" height="28" rx="12" fill="#C7D3E8"/><rect x="14" y="32" width="206" height="12" fill="#C7D3E8"/>
+<circle cx="30" cy="30" r="4" fill="#1E4FA3"/><circle cx="43" cy="30" r="4" fill="#7895C8"/><rect x="58" y="26" width="60" height="8" rx="4" fill="#7895C8"/>
+<circle cx="34" cy="64" r="10" fill="#1E4FA3"/><rect x="50" y="56" width="120" height="16" rx="8" fill="#DDE5F1"/>
+<rect x="30" y="84" width="174" height="118" rx="10" fill="#FFFFFF" stroke="#A5B9DA" stroke-width="1.5"/>
+<rect x="42" y="96" width="96" height="8" rx="4" fill="#1D2433" opacity=".75"/>
+<circle cx="52" cy="126" r="9" fill="#8FA7D1"/><rect x="68" y="122" width="72" height="8" rx="4" fill="#C7C8CC"/>
+<circle cx="52" cy="152" r="9" fill="#6284BF"/><rect x="68" y="148" width="60" height="8" rx="4" fill="#C7C8CC"/>
+<circle cx="184" cy="126" r="9" fill="none" stroke="#BBBDC2" stroke-width="2"/>
+<circle cx="184" cy="152" r="9" fill="none" stroke="#BBBDC2" stroke-width="2"/>
+<g class="m-c1"><circle cx="184" cy="126" r="9" fill="#2E9E5B"/><path d="M179.5 126l3 3 6-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g class="m-c2"><circle cx="184" cy="152" r="9" fill="#2E9E5B"/><path d="M179.5 152l3 3 6-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<rect x="42" y="172" width="150" height="20" rx="6" fill="#D2DCED"/>
+<rect class="m-btn" x="42" y="172" width="150" height="20" rx="6" fill="#1E4FA3"/>
+<text class="sans m-btn" x="117" y="186" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">4 eyes ✓</text>
+<g class="m-file">
+<rect x="244" y="86" width="48" height="58" rx="6" fill="#1D6F42"/>
+<path d="M252 100h32M252 112h32M252 124h32M264 94v42M276 94v42" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+</g>
+<g class="m-lock"><rect x="262" y="128" width="26" height="20" rx="4" fill="#1D2433"/><path d="M268 128v-6a7 7 0 0 1 14 0v6" stroke="#1D2433" stroke-width="3.5" fill="none"/><circle cx="275" cy="138" r="2.6" fill="#fff"/></g>
+<g><rect x="334" y="24" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#A5B9DA"/>
+<rect class="m-hit0" x="334" y="24" width="40" height="40" rx="9" fill="#C7D3E8"/>
+<path d="M343 36h22v16h-22z M343 36l11 9 11-9" stroke="#1E4FA3" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle class="m-p0" cx="292" cy="115" r="5" fill="#1E4FA3"/></g><g><rect x="334" y="95" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#A5B9DA"/>
+<rect class="m-hit1" x="334" y="95" width="40" height="40" rx="9" fill="#C7D3E8"/>
+<path d="M342 109h9l3 4h12v12h-24z" fill="#1E4FA3"/>
+<circle class="m-p1" cx="292" cy="115" r="5" fill="#1E4FA3"/></g><g><rect x="334" y="166" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#A5B9DA"/>
+<rect class="m-hit2" x="334" y="166" width="40" height="40" rx="9" fill="#C7D3E8"/>
+<text x="354" y="191" font-size="11" font-weight="800" text-anchor="middle" fill="#1E4FA3" class="mono">SFTP</text>
+<circle class="m-p2" cx="292" cy="115" r="5" fill="#1E4FA3"/></g></g></g>
+<text class="mono" x="38" y="290" font-size="12" font-weight="700" letter-spacing="1.8" fill="#1E4FA3">CORPORACIÓN FARMACÉUTICA</text>
+<text class="sans" x="38" y="316" font-size="25" font-weight="800" letter-spacing="-.3" fill="#1D2433">Agentic AI for sales billing</text>
+<text class="sans" x="38" y="348" font-size="15" fill="#5B6274">Technical consultant &amp; developer</text>
+<rect x="38" y="410" width="90" height="24" rx="7" fill="#DDE5F1"/><text class="mono" x="83" y="426" font-size="12" text-anchor="middle" fill="#14336A">TypeScript</text><rect x="134" y="410" width="126" height="24" rx="7" fill="#DDE5F1"/><text class="mono" x="197" y="426" font-size="12" text-anchor="middle" fill="#14336A">Microsoft Teams</text>
+<g class="go"><circle cx="392" cy="422" r="20" fill="#1E4FA3"/><path d="M383 422h17m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

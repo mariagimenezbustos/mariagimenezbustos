@@ -1,0 +1,23 @@
+{
+  "name": "mariagimenezbustos",
+  "description": "Builds the GitHub profile README from content/",
+  "scripts": {
+    "build": "tsx scripts/build.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/d3-delaunay": "^6.0.4",
+    "@types/d3-geo": "^3.1.1",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "@types/topojson-client": "^3.1.5",
+    "d3-delaunay": "^6.0.6",
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "world-atlas": "^2.0.2"
+  },
+  "private": true,
+  "type": "module"
+}
