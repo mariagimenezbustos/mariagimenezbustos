@@ -113,6 +113,22 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
   {
    "type": "Feature",
    "properties": {
+    "title": "Siegen · Alemania",
+    "description": "Un semestre de Erasmus.",
+    "marker-color": "#E9A82A",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0243,
+     50.8749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "title": "Milán · Italia",
     "description": "Un verano como au pair, entre Milán y la Costa Smeralda.",
     "marker-color": "#4F8F45",
@@ -139,22 +155,6 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
     "coordinates": [
      9.5341,
      41.1367
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "title": "Siegen · Alemania",
-    "description": "Un semestre de Erasmus.",
-    "marker-color": "#E9A82A",
-    "marker-size": "medium"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.0243,
-     50.8749
     ]
    }
   },
@@ -212,8 +212,7 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
     "title": "Madrid · España",
     "description": "Mi casa hoy, donde desarrollo software en EMPA.",
     "marker-color": "#1593A8",
-    "marker-size": "large",
-    "marker-symbol": "building"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",

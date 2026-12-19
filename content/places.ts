@@ -78,6 +78,15 @@ export const places: Place[] = [
     },
   },
   {
+    id: 'siegen',
+    city: 'Siegen',
+    country: GERMANY,
+    lat: 50.8749,
+    lng: 8.0243,
+    color: 'saffron',
+    note: ERASMUS_NOTE,
+  },
+  {
     id: 'milan',
     city: { en: 'Milan', es: 'Milán', ca: 'Milà', de: 'Mailand', it: 'Milano' },
     country: ITALY,
@@ -94,15 +103,6 @@ export const places: Place[] = [
     lng: 9.5341,
     color: 'olive',
     note: ITALY_NOTE,
-  },
-  {
-    id: 'siegen',
-    city: 'Siegen',
-    country: GERMANY,
-    lat: 50.8749,
-    lng: 8.0243,
-    color: 'saffron',
-    note: ERASMUS_NOTE,
   },
   {
     id: 'antwerp',
@@ -150,7 +150,6 @@ export const places: Place[] = [
     lat: 40.4168,
     lng: -3.7038,
     color: 'turquoise',
-    badge: 'now',
     note: {
       en: 'Home today, building software at EMPA.',
       es: 'Mi casa hoy, donde desarrollo software en EMPA.',

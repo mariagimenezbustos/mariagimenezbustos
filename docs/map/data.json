@@ -132,6 +132,34 @@
       }
     },
     {
+      "id": "siegen",
+      "lat": 50.8749,
+      "lng": 8.0243,
+      "color": "#E9A82A",
+      "badge": null,
+      "city": {
+        "en": "Siegen",
+        "es": "Siegen",
+        "ca": "Siegen",
+        "de": "Siegen",
+        "it": "Siegen"
+      },
+      "country": {
+        "en": "Germany",
+        "es": "Alemania",
+        "ca": "Alemanya",
+        "de": "Deutschland",
+        "it": "Germania"
+      },
+      "note": {
+        "en": "An Erasmus semester.",
+        "es": "Un semestre de Erasmus.",
+        "ca": "Un semestre d'Erasmus.",
+        "de": "Ein Erasmus-Semester.",
+        "it": "Un semestre in Erasmus."
+      }
+    },
+    {
       "id": "milan",
       "lat": 45.4642,
       "lng": 9.19,
@@ -185,34 +213,6 @@
         "ca": "Un estiu com a au pair, entre Milà i la Costa Smeralda.",
         "de": "Ein Sommer als Au-pair zwischen Mailand und der Costa Smeralda.",
         "it": "Un'estate come au pair, tra Milano e la Costa Smeralda."
-      }
-    },
-    {
-      "id": "siegen",
-      "lat": 50.8749,
-      "lng": 8.0243,
-      "color": "#E9A82A",
-      "badge": null,
-      "city": {
-        "en": "Siegen",
-        "es": "Siegen",
-        "ca": "Siegen",
-        "de": "Siegen",
-        "it": "Siegen"
-      },
-      "country": {
-        "en": "Germany",
-        "es": "Alemania",
-        "ca": "Alemanya",
-        "de": "Deutschland",
-        "it": "Germania"
-      },
-      "note": {
-        "en": "An Erasmus semester.",
-        "es": "Un semestre de Erasmus.",
-        "ca": "Un semestre d'Erasmus.",
-        "de": "Ein Erasmus-Semester.",
-        "it": "Un semestre in Erasmus."
       }
     },
     {
@@ -304,7 +304,7 @@
       "lat": 40.4168,
       "lng": -3.7038,
       "color": "#1593A8",
-      "badge": "now",
+      "badge": null,
       "city": {
         "en": "Madrid",
         "es": "Madrid",

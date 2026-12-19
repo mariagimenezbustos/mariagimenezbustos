@@ -113,6 +113,22 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
   {
    "type": "Feature",
    "properties": {
+    "title": "Siegen · Deutschland",
+    "description": "Ein Erasmus-Semester.",
+    "marker-color": "#E9A82A",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0243,
+     50.8749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "title": "Mailand · Italien",
     "description": "Ein Sommer als Au-pair zwischen Mailand und der Costa Smeralda.",
     "marker-color": "#4F8F45",
@@ -139,22 +155,6 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
     "coordinates": [
      9.5341,
      41.1367
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "title": "Siegen · Deutschland",
-    "description": "Ein Erasmus-Semester.",
-    "marker-color": "#E9A82A",
-    "marker-size": "medium"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.0243,
-     50.8749
     ]
    }
   },
@@ -212,8 +212,7 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
     "title": "Madrid · Spanien",
     "description": "Mein Zuhause heute: Hier entwickle ich Software bei EMPA.",
     "marker-color": "#1593A8",
-    "marker-size": "large",
-    "marker-symbol": "building"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",

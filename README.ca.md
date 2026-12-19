@@ -113,6 +113,22 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
   {
    "type": "Feature",
    "properties": {
+    "title": "Siegen · Alemanya",
+    "description": "Un semestre d'Erasmus.",
+    "marker-color": "#E9A82A",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0243,
+     50.8749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "title": "Milà · Itàlia",
     "description": "Un estiu com a au pair, entre Milà i la Costa Smeralda.",
     "marker-color": "#4F8F45",
@@ -139,22 +155,6 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
     "coordinates": [
      9.5341,
      41.1367
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "title": "Siegen · Alemanya",
-    "description": "Un semestre d'Erasmus.",
-    "marker-color": "#E9A82A",
-    "marker-size": "medium"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.0243,
-     50.8749
     ]
    }
   },
@@ -212,8 +212,7 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
     "title": "Madrid · Espanya",
     "description": "Casa meva avui, on desenvolupo programari a EMPA.",
     "marker-color": "#1593A8",
-    "marker-size": "large",
-    "marker-symbol": "building"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",

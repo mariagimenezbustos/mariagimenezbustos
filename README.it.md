@@ -113,6 +113,22 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
   {
    "type": "Feature",
    "properties": {
+    "title": "Siegen · Germania",
+    "description": "Un semestre in Erasmus.",
+    "marker-color": "#E9A82A",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0243,
+     50.8749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "title": "Milano · Italia",
     "description": "Un'estate come au pair, tra Milano e la Costa Smeralda.",
     "marker-color": "#4F8F45",
@@ -139,22 +155,6 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
     "coordinates": [
      9.5341,
      41.1367
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "title": "Siegen · Germania",
-    "description": "Un semestre in Erasmus.",
-    "marker-color": "#E9A82A",
-    "marker-size": "medium"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.0243,
-     50.8749
     ]
    }
   },
@@ -212,8 +212,7 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
     "title": "Madrid · Spagna",
     "description": "Casa mia oggi, dove sviluppo software in EMPA.",
     "marker-color": "#1593A8",
-    "marker-size": "large",
-    "marker-symbol": "building"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",

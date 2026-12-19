@@ -13,10 +13,10 @@
 
 ### What I built
 
-- [x] Connected the client's robot gym system, which handles everything around a training session such as bookings, with the platform we build for them, as part of the project team.
+- [x] Connected the client's operations system, which handles everything around a training session such as bookings, with the platform we build for them, as part of the project team.
 - [x] Specified the session-level data API (training time, episodes, datasets, data volume) together with the client's platform team.
 - [x] Designed reliable delivery: retry rules on the sending side, idempotent processing on the receiving side, no double counting.
-- [x] Brought the gym system's data into our platform: live cell health and per-project training data.
+- [x] Brought the operations system's data into our platform: live cell health and per-project training data.
 
 ### Stack
 

@@ -113,6 +113,22 @@ Tap a tile to open the project. Client names are kept private.
   {
    "type": "Feature",
    "properties": {
+    "title": "Siegen · Germany",
+    "description": "An Erasmus semester.",
+    "marker-color": "#E9A82A",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.0243,
+     50.8749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "title": "Milan · Italy",
     "description": "A summer as an au pair, between Milan and the Costa Smeralda.",
     "marker-color": "#4F8F45",
@@ -139,22 +155,6 @@ Tap a tile to open the project. Client names are kept private.
     "coordinates": [
      9.5341,
      41.1367
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "title": "Siegen · Germany",
-    "description": "An Erasmus semester.",
-    "marker-color": "#E9A82A",
-    "marker-size": "medium"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.0243,
-     50.8749
     ]
    }
   },
@@ -212,8 +212,7 @@ Tap a tile to open the project. Client names are kept private.
     "title": "Madrid · Spain",
     "description": "Home today, building software at EMPA.",
     "marker-color": "#1593A8",
-    "marker-size": "large",
-    "marker-symbol": "building"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
