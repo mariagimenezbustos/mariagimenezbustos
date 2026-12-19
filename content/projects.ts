@@ -55,10 +55,10 @@ export const projects: Project[] = [
     story:
       "As a robotics platform team, we want every training session's data to arrive exactly once, even when the network doesn't cooperate.",
     built: [
-      "Integrated the company's robot training environment with its management platform, as part of the project team.",
+      "Connected the client's robot gym system, which handles everything around a training session such as bookings, with the platform we build for them, as part of the project team.",
       "Specified the session-level data API (training time, episodes, datasets, data volume) together with the client's platform team.",
       'Designed reliable delivery: retry rules on the sending side, idempotent processing on the receiving side, no double counting.',
-      'Brought the training data into the platform: live cell health and per-project training data.',
+      "Brought the gym system's data into our platform: live cell health and per-project training data.",
     ],
     stack: ['TypeScript', 'REST API', 'OpenAPI', 'Idempotency', 'Retries'],
   },

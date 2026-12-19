@@ -52,8 +52,7 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
     "title": "Barcelona · Spanien",
     "description": "Hier geboren und aufgewachsen. Studium der Angewandten Sprachen an der Universitat Pompeu Fabra.",
     "marker-color": "#D2502E",
-    "marker-size": "large",
-    "marker-symbol": "star"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
@@ -67,7 +66,7 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
    "type": "Feature",
    "properties": {
     "title": "Exeter · England",
-    "description": "Ein paar Sommer in England.",
+    "description": "Ein Sommer zum Englischlernen.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
@@ -83,7 +82,7 @@ Tippen Sie auf eine Kachel, um das Projekt zu öffnen. Kundennamen bleiben vertr
    "type": "Feature",
    "properties": {
     "title": "Scarborough · England",
-    "description": "Ein paar Sommer in England.",
+    "description": "Ein Sommer zum Englischlernen.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },

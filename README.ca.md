@@ -52,8 +52,7 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
     "title": "Barcelona · Espanya",
     "description": "Hi vaig néixer i créixer. Vaig estudiar Llengües Aplicades a la Universitat Pompeu Fabra.",
     "marker-color": "#D2502E",
-    "marker-size": "large",
-    "marker-symbol": "star"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
@@ -67,7 +66,7 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
    "type": "Feature",
    "properties": {
     "title": "Exeter · Anglaterra",
-    "description": "Un parell d'estius a Anglaterra.",
+    "description": "Un estiu aprenent anglès.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
@@ -83,7 +82,7 @@ Toca una rajola per obrir el projecte. Els noms dels clients són confidencials.
    "type": "Feature",
    "properties": {
     "title": "Scarborough · Anglaterra",
-    "description": "Un parell d'estius a Anglaterra.",
+    "description": "Un estiu aprenent anglès.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },

@@ -49,11 +49,10 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
   {
    "type": "Feature",
    "properties": {
-    "title": "Barcelona · Spagna",
+    "title": "Barcellona · Spagna",
     "description": "Nata e cresciuta qui. Ho studiato Lingue Applicate all'Universitat Pompeu Fabra.",
     "marker-color": "#D2502E",
-    "marker-size": "large",
-    "marker-symbol": "star"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
@@ -67,7 +66,7 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
    "type": "Feature",
    "properties": {
     "title": "Exeter · Inghilterra",
-    "description": "Un paio d'estati in Inghilterra.",
+    "description": "Un'estate a imparare l'inglese.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
@@ -83,7 +82,7 @@ Tocca una piastrella per aprire il progetto. I nomi dei clienti restano riservat
    "type": "Feature",
    "properties": {
     "title": "Scarborough · Inghilterra",
-    "description": "Un paio d'estati in Inghilterra.",
+    "description": "Un'estate a imparare l'inglese.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },

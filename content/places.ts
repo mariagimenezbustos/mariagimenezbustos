@@ -6,11 +6,11 @@ const ITALY: Localized = { en: 'Italy', es: 'Italia', ca: 'Itàlia', de: 'Italie
 const SPAIN: Localized = { en: 'Spain', es: 'España', ca: 'Espanya', de: 'Spanien', it: 'Spagna' };
 
 const ENGLAND_NOTE: Localized = {
-  en: 'A couple of summers in England.',
-  es: 'Un par de veranos en Inglaterra.',
-  ca: "Un parell d'estius a Anglaterra.",
-  de: 'Ein paar Sommer in England.',
-  it: "Un paio d'estati in Inghilterra.",
+  en: 'A summer learning English.',
+  es: 'Un verano aprendiendo inglés.',
+  ca: 'Un estiu aprenent anglès.',
+  de: 'Ein Sommer zum Englischlernen.',
+  it: "Un'estate a imparare l'inglese.",
 };
 const ITALY_NOTE: Localized = {
   en: 'A summer as an au pair, between Milan and the Costa Smeralda.',
@@ -31,12 +31,11 @@ const ERASMUS_NOTE: Localized = {
 export const places: Place[] = [
   {
     id: 'barcelona',
-    city: 'Barcelona',
+    city: { en: 'Barcelona', es: 'Barcelona', ca: 'Barcelona', de: 'Barcelona', it: 'Barcellona' },
     country: SPAIN,
     lat: 41.3874,
     lng: 2.1686,
     color: 'terracotta',
-    badge: 'born',
     note: {
       en: 'Born and raised. Studied applied languages at Universitat Pompeu Fabra.',
       es: 'Aquí nací y crecí. Estudié Lenguas Aplicadas en la Universitat Pompeu Fabra.',

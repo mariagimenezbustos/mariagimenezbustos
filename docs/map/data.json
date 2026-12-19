@@ -24,13 +24,13 @@
       "lat": 41.3874,
       "lng": 2.1686,
       "color": "#D2502E",
-      "badge": "born",
+      "badge": null,
       "city": {
         "en": "Barcelona",
         "es": "Barcelona",
         "ca": "Barcelona",
         "de": "Barcelona",
-        "it": "Barcelona"
+        "it": "Barcellona"
       },
       "country": {
         "en": "Spain",
@@ -68,11 +68,11 @@
         "it": "Inghilterra"
       },
       "note": {
-        "en": "A couple of summers in England.",
-        "es": "Un par de veranos en Inglaterra.",
-        "ca": "Un parell d'estius a Anglaterra.",
-        "de": "Ein paar Sommer in England.",
-        "it": "Un paio d'estati in Inghilterra."
+        "en": "A summer learning English.",
+        "es": "Un verano aprendiendo inglés.",
+        "ca": "Un estiu aprenent anglès.",
+        "de": "Ein Sommer zum Englischlernen.",
+        "it": "Un'estate a imparare l'inglese."
       }
     },
     {
@@ -96,11 +96,11 @@
         "it": "Inghilterra"
       },
       "note": {
-        "en": "A couple of summers in England.",
-        "es": "Un par de veranos en Inglaterra.",
-        "ca": "Un parell d'estius a Anglaterra.",
-        "de": "Ein paar Sommer in England.",
-        "it": "Un paio d'estati in Inghilterra."
+        "en": "A summer learning English.",
+        "es": "Un verano aprendiendo inglés.",
+        "ca": "Un estiu aprenent anglès.",
+        "de": "Ein Sommer zum Englischlernen.",
+        "it": "Un'estate a imparare l'inglese."
       }
     },
     {

@@ -52,8 +52,7 @@ Tap a tile to open the project. Client names are kept private.
     "title": "Barcelona · Spain",
     "description": "Born and raised. Studied applied languages at Universitat Pompeu Fabra.",
     "marker-color": "#D2502E",
-    "marker-size": "large",
-    "marker-symbol": "star"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
@@ -67,7 +66,7 @@ Tap a tile to open the project. Client names are kept private.
    "type": "Feature",
    "properties": {
     "title": "Exeter · England",
-    "description": "A couple of summers in England.",
+    "description": "A summer learning English.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
@@ -83,7 +82,7 @@ Tap a tile to open the project. Client names are kept private.
    "type": "Feature",
    "properties": {
     "title": "Scarborough · England",
-    "description": "A couple of summers in England.",
+    "description": "A summer learning English.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },

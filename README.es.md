@@ -52,8 +52,7 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
     "title": "Barcelona · España",
     "description": "Aquí nací y crecí. Estudié Lenguas Aplicadas en la Universitat Pompeu Fabra.",
     "marker-color": "#D2502E",
-    "marker-size": "large",
-    "marker-symbol": "star"
+    "marker-size": "medium"
    },
    "geometry": {
     "type": "Point",
@@ -67,7 +66,7 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
    "type": "Feature",
    "properties": {
     "title": "Exeter · Inglaterra",
-    "description": "Un par de veranos en Inglaterra.",
+    "description": "Un verano aprendiendo inglés.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
@@ -83,7 +82,7 @@ Toca una baldosa para abrir el proyecto. Los nombres de los clientes son confide
    "type": "Feature",
    "properties": {
     "title": "Scarborough · Inglaterra",
-    "description": "Un par de veranos en Inglaterra.",
+    "description": "Un verano aprendiendo inglés.",
     "marker-color": "#1E4FA3",
     "marker-size": "medium"
    },
